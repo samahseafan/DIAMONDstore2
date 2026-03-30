@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/ivRingAddFragment"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/ic_add_photo"
+            android:scaleType="centerCrop"
+            android:background="@drawable/item_background" />
+
+        <EditText
+            android:id="@+id/etGemstoneType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Gemstone Type" />
+
+        <EditText
+            android:id="@+id/etShapeRing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ring Shape" />
+
+        <EditText
+            android:id="@+id/etSizeRing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Size" />
+
+        <EditText
+            android:id="@+id/etWeightRing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Weight" />
+
+        <EditText
+            android:id="@+id/etGemstoneColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Gemstone Color" />
+
+        <EditText
+            android:id="@+id/etManufacturerRing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Manufacturer" />
+
+        <EditText
+            android:id="@+id/etCountryRing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Country" />
+
+        <EditText
+            android:id="@+id/etPriceRing"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price" />
+
+        <Button
+            android:id="@+id/btnAddRing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Ring"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+</ScrollView>
